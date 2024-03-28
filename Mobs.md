@@ -45,3 +45,12 @@ Currently, there are several ambient flying creatures which can be slain to get 
 <img src="https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/screenshots/butterflysetc.png" width=500 />
 
 <img src="https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/screenshots/torchbug.png" width=500 />
+
+
+## Races / NPCs
+
+Currently, there are two races implemented as NPCs: Khajiit and Falmer. These NPCs can take on the role of villagers and are found within Villages alongside Minecraft's Villagers. They can breed too, so you can have your own little Khajiits running around!
+
+<img src="https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/screenshots/falmer.png" width=500 />
+
+<img src="https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/screenshots/khajiit.png" width=500 />
