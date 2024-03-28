@@ -43,7 +43,7 @@ To obtain shouts, there are shout walls which generate in your world. Simply ent
 
 ### Spells
 
-As well as shouts, we have a spells and magicka system. In the latest version of this mod, we have two spells (fireball and turn undead) and are currently only obtainable via spell books. These spell books have a chance to drop upon slaying evokers or witches, or can be found in many structure chests, such as those in dungeons or strongholds!
+As well as shouts, we have a spells and magicka system. In the latest version of this mod, we have a few spells (i.e., fireball and turn undead) and are currently only obtainable via spell books. These spell books have a chance to drop upon slaying evokers or witches, or can be found in many structure chests, such as those in dungeons or strongholds!
 
 [Visit the in-depth Spell pages to learn more!](https://github.com/ryankshah/skyrimcraft/wiki/Spells)
 
