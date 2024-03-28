@@ -57,6 +57,20 @@ A big part of Skyrim itself is Alchemy. In this mod, we are working on an Alchem
 [Visit the in-depth Alchemy pages to learn more!](https://github.com/ryankshah/skyrimcraft/wiki/Alchemy)
 
 
+## Cooking
+
+We have implemented an Oven for you to cook items specific to Skyrimcraft, such as the infamous Sweet Roll and other baked goods / foods.
+
+[Visit the Cooking page to learn more!](https://github.com/ryankshah/skyrimcraft/wiki/Cooking)
+
+
+## Forging
+
+We have implemented a Forge for you to craft equipment (melee weapons and bows) and armors specific to Skyrimcraft.
+
+[Visit the Forging page to learn more!](https://github.com/ryankshah/skyrimcraft/wiki/Forging)
+
+
 ## Blocks and Items
 
 This mod brings a variety of ores, ingots, foods, items and more to the game from Skyrim! To learn more about the mod's blocks and items, how to obtain them and their uses, use one of the following options:
