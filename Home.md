@@ -73,19 +73,15 @@ We have implemented a Forge for you to craft equipment (melee weapons and bows) 
 
 ## Blocks and Items
 
-This mod brings a variety of ores, ingots, foods, items and more to the game from Skyrim! To learn more about the mod's blocks and items, how to obtain them and their uses, use one of the following options:
+This mod brings a variety of ores, ingots, foods, items, plants and more to the game from Skyrim! You will encounter various generated blocks, such as mushrooms for related ingredients and different mobs around that will drop some of these items too. Explore your world to discover what there is to offer!
 
-* [Blocks](https://github.com/ryankshah/skyrimcraft/wiki/Blocks#blocks)
-  * [Ores](https://github.com/ryankshah/skyrimcraft/wiki/Blocks#ores)
-  * [Plants and Crops](https://github.com/ryankshah/skyrimcraft/wiki/Blocks#plants-and-crops)
-  * [Oven](https://github.com/ryankshah/skyrimcraft/wiki/Blocks#oven)
-  * [Alchemy Table](https://github.com/ryankshah/skyrimcraft/wiki/Blocks#alchemy-table)
-* [Items](https://github.com/ryankshah/skyrimcraft/wiki/Items#items)
-  * [Materials](https://github.com/ryankshah/skyrimcraft/wiki/Items#materials)
-  * [Ingredients](https://github.com/ryankshah/skyrimcraft/wiki/Items#ingredients)
-  * [Food](https://github.com/ryankshah/skyrimcraft/wiki/Items#food)
-  * [Magic (Potions, Spellbooks, etc.)](https://github.com/ryankshah/skyrimcraft/wiki/Items#magic--potions--spellbooks--etc-)
 
+![separator](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/separator.png)
+
+
+## Creatures and Monsters
+
+This mod brings a variety of creatures in Skyrimcraft, and you can learn more about them by visiting the [Mobs page](https://github.com/ryankshah/skyrimcraft/wiki/Mobs) to learn more!
 
 ![separator](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/separator.png)
 
