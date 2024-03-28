@@ -25,3 +25,24 @@ Skyrim implements dungeons where you can find loot and fight draugrs and dwarven
 <img src="https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/screenshots/dungeon_2.png" width=500 />
 <img src="https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/screenshots/dungeon_3.png" width=500 />
 <img src="https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/screenshots/dungeon_4.png" width=500 />
+
+
+## Watch Towers
+
+Will there be loot?
+
+<img src="https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/screenshots/watchtower.png" width=500 />
+
+
+## Ruins
+
+A variety of different ruins can be found in grove and snowy slopes biomes, are there treasures to be found or is it simply just rock?
+
+<img src="https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/screenshots/ruins.png" width=500 />
+
+
+## Monuments
+
+Praise for the gods from the ancestors, find cool monuments around the world!
+
+<img src="https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/screenshots/monument.png" width=500 />
