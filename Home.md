@@ -10,7 +10,7 @@ time to bring back this mod.
 NB: This mod is currently in a pre-release state and thus, you may encounter some bugs.
 If this is the case, please feel free to report an issue.
 
-[![download](https://www.dropbox.com/s/9a1hmo7qrmm2kyh/download_skyrmcraft_button.png?raw=1)](curseforge.com/minecraft/mc-mods/the-ender-scrolls-skyrimcraft-the-revival)
+<a href="https://www.curseforge.com/minecraft/mc-mods/the-ender-scrolls-skyrimcraft-the-revival"><img src="https://i.imgur.com/0QSqMFr.png" width=400/></a>
 
 ![separator](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/separator.png)
 
@@ -18,30 +18,28 @@ If this is the case, please feel free to report an issue.
 
 This feature brings the Skyrim in-game interface right to your Minecraft client! From the status indicator bars (health, magicka, stamina) to the compass, we try to have it all! In the mod's current state the compass includes the current entity you are attacking, as well as known structures. So far, known structures only include villages and shout walls, among some others but more will be added in later versions!
 
-![ingame1](https://www.dropbox.com/s/xda1m4smf506qw3/ingame_1.png?raw=1)
-
-![ingame2](https://www.dropbox.com/s/9kb0rvxpw6mhvan/ingame_2.png?raw=1)
+![ingame1](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/screenshots/overlay.png)
 
 We also implement a Skyrim options menu, which allows you to access a variety of options. Currently, only the magic interface is available. To access this menu, the default key to press is **M**, but this can be configured in the controls menu.
 
-![map](https://www.dropbox.com/s/s0w9m7klo9hjnmb/map.png?raw=1)
+![map](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/screenshots/menu_map.png)
 
 
 ## Magicka, Spells and Shouts
 
-This feature brings your world a magicka system which allows you to cast spells and shouts found in Skyrim! Both spells and shouts can be selected (once learned) in the magic interface. To access the magic interface, locate the magic option in the Skyrim menu options (by default, pressing the **M** key). To select any learned spell or shout, press one of the selection keys (displayed in the magic interface) which are also customisable in your control settings. A player's magicka replenishes slowly over time - in future, this will be modified through use of enchantment (fortify magicka), spell (equilibrium) or skills.
+This feature brings your world a magicka system which allows you to cast spells and shouts found in Skyrim! Both spells and shouts can be selected (once learned) in the magic interface. To access the magic interface, locate the magic option in the Skyrim menu options (by default, pressing the **M** key). To select any learned spell or shout, press one of the selection keys (displayed in the magic interface) which are also customisable in your control settings. A player's magicka replenishes slowly over time - in future, this will be modified through use of enchantment (i.e., fortify magicka), spells (i.e., equilibrium) or skills.
 
 ### Shouts
 
-First, and probably most important... Dragon Shouts! Currently in this state of the mod, we have implemented **Unrelenting Force**, **Storm Call** and **Whirlwind Sprint**. More will be added in future updates!
+First, and probably most important... Dragon Shouts! Currently in this state of the mod, we have implemented **Unrelenting Force**, **Storm Call** and **Whirlwind Sprint** and many others. More shouts are to come in future updates!
 
 To obtain shouts, there are shout walls which generate in your world. Simply enter the structure and right click on the words to obtain a shout! In future updates, we plan on implementing a souls-based system, as in Skyrim itself, for which you can obtain shouts when interacting with the wall.
 
 [Visit the in-depth Shout pages to learn more!](https://github.com/ryankshah/skyrimcraft/wiki/Dragon-Shouts)
 
-![shoutwall1](https://www.dropbox.com/s/phkt0tgidi9ay65/shout_wall_1.png?raw=1)
+![shoutwall1](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/screenshots/shout_wall_1.png)
 
-![shoutwall2](https://www.dropbox.com/s/2wiqwm084sjt7im/shout_wall_2.png?raw=1)
+![shoutwall2](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/screenshots/shout_wall_2.png)
 
 ### Spells
 
@@ -49,7 +47,7 @@ As well as shouts, we have a spells and magicka system. In the latest version of
 
 [Visit the in-depth Spell pages to learn more!](https://github.com/ryankshah/skyrimcraft/wiki/Spells)
 
-![magicinterface](https://www.dropbox.com/s/7dkqiwlbrykwpmi/spells_gui.png?raw=1)
+![magicinterface](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/screenshots/magic.png)
 
 
 ## Alchemy
