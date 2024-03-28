@@ -83,6 +83,16 @@ This mod brings a variety of ores, ingots, foods, items, plants and more to the 
 
 This mod brings a variety of creatures in Skyrimcraft, and you can learn more about them by visiting the [Mobs page](https://github.com/ryankshah/skyrimcraft/wiki/Mobs) to learn more!
 
+![magicinterface](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/screenshots/giant.png)
+
+![separator](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/separator.png)
+
+## Structures
+
+This mod brings a variety of different structures to your Minecraft world, and you can learn more about them by visiting the [Structures page](https://github.com/ryankshah/skyrimcraft/wiki/Structures) to learn more!
+
+![magicinterface](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/screenshots/dungeon_2.png)
+
 ![separator](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/separator.png)
 
 
