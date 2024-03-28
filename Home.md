@@ -1,0 +1,95 @@
+![banner](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/skyrimcraft_logo.png)
+
+# The Ender Scrolls - Skyrimcraft
+
+This is a [NeoForge](https://neoforged.net/) mod which aims to bring the
+world of Skyrim right to your Minecraft world! With this mod previously left in a state
+for Minecraft 1.2.5 under my old handle madcrazydrumma, I felt that it was finally about
+time to bring back this mod.
+
+NB: This mod is currently in a pre-release state and thus, you may encounter some bugs.
+If this is the case, please feel free to report an issue.
+
+[![download](https://www.dropbox.com/s/9a1hmo7qrmm2kyh/download_skyrmcraft_button.png?raw=1)](curseforge.com/minecraft/mc-mods/the-ender-scrolls-skyrimcraft-the-revival)
+
+![separator](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/separator.png)
+
+## Skyrim's In-Game GUI
+
+This feature brings the Skyrim in-game interface right to your Minecraft client! From the status indicator bars (health, magicka, stamina) to the compass, we try to have it all! In the mod's current state the compass includes the current entity you are attacking, as well as known structures. So far, known structures only include villages and shout walls, among some others but more will be added in later versions!
+
+![ingame1](https://www.dropbox.com/s/xda1m4smf506qw3/ingame_1.png?raw=1)
+
+![ingame2](https://www.dropbox.com/s/9kb0rvxpw6mhvan/ingame_2.png?raw=1)
+
+We also implement a Skyrim options menu, which allows you to access a variety of options. Currently, only the magic interface is available. To access this menu, the default key to press is **M**, but this can be configured in the controls menu.
+
+![map](https://www.dropbox.com/s/s0w9m7klo9hjnmb/map.png?raw=1)
+
+
+## Magicka, Spells and Shouts
+
+This feature brings your world a magicka system which allows you to cast spells and shouts found in Skyrim! Both spells and shouts can be selected (once learned) in the magic interface. To access the magic interface, locate the magic option in the Skyrim menu options (by default, pressing the **M** key). To select any learned spell or shout, press one of the selection keys (displayed in the magic interface) which are also customisable in your control settings. A player's magicka replenishes slowly over time - in future, this will be modified through use of enchantment (fortify magicka), spell (equilibrium) or skills.
+
+### Shouts
+
+First, and probably most important... Dragon Shouts! Currently in this state of the mod, we have implemented **Unrelenting Force**, **Storm Call** and **Whirlwind Sprint**. More will be added in future updates!
+
+To obtain shouts, there are shout walls which generate in your world. Simply enter the structure and right click on the words to obtain a shout! In future updates, we plan on implementing a souls-based system, as in Skyrim itself, for which you can obtain shouts when interacting with the wall.
+
+[Visit the in-depth Shout pages to learn more!](https://github.com/ryankshah/skyrimcraft/wiki/Dragon-Shouts)
+
+![shoutwall1](https://www.dropbox.com/s/phkt0tgidi9ay65/shout_wall_1.png?raw=1)
+
+![shoutwall2](https://www.dropbox.com/s/2wiqwm084sjt7im/shout_wall_2.png?raw=1)
+
+### Spells
+
+As well as shouts, we have a spells and magicka system. In the latest version of this mod, we have two spells (fireball and turn undead) and are currently only obtainable via spell books. These spell books have a chance to drop upon slaying evokers or witches, or can be found in many structure chests, such as those in dungeons or strongholds!
+
+[Visit the in-depth Spell pages to learn more!](https://github.com/ryankshah/skyrimcraft/wiki/Spells)
+
+![magicinterface](https://www.dropbox.com/s/7dkqiwlbrykwpmi/spells_gui.png?raw=1)
+
+
+## Alchemy
+
+A big part of Skyrim itself is Alchemy. In this mod, we are working on an Alchemy system which enables you to make potions of different kinds using the ingredients you gather on your journey! In the mod's current state, alchemy is a standalone system which just requires an alchemy table and the required ingredients. However, in future updates we plan on implementing a skills-based system to which Alchemy will become a part of.
+
+[Visit the in-depth Alchemy pages to learn more!](https://github.com/ryankshah/skyrimcraft/wiki/Alchemy)
+
+
+## Blocks and Items
+
+This mod brings a variety of ores, ingots, foods, items and more to the game from Skyrim! To learn more about the mod's blocks and items, how to obtain them and their uses, use one of the following options:
+
+* [Blocks](https://github.com/ryankshah/skyrimcraft/wiki/Blocks#blocks)
+  * [Ores](https://github.com/ryankshah/skyrimcraft/wiki/Blocks#ores)
+  * [Plants and Crops](https://github.com/ryankshah/skyrimcraft/wiki/Blocks#plants-and-crops)
+  * [Oven](https://github.com/ryankshah/skyrimcraft/wiki/Blocks#oven)
+  * [Alchemy Table](https://github.com/ryankshah/skyrimcraft/wiki/Blocks#alchemy-table)
+* [Items](https://github.com/ryankshah/skyrimcraft/wiki/Items#items)
+  * [Materials](https://github.com/ryankshah/skyrimcraft/wiki/Items#materials)
+  * [Ingredients](https://github.com/ryankshah/skyrimcraft/wiki/Items#ingredients)
+  * [Food](https://github.com/ryankshah/skyrimcraft/wiki/Items#food)
+  * [Magic (Potions, Spellbooks, etc.)](https://github.com/ryankshah/skyrimcraft/wiki/Items#magic--potions--spellbooks--etc-)
+
+
+![separator](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/separator.png)
+
+
+## Videos
+
+Coming soon...
+
+
+![separator](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/separator.png)
+
+
+## Frequently Asked Questions
+
+### Can I use this mod in my modpack?
+Go ahead! Just make ensure you abide by the following conditions:
+1. You cannot claim that you own the entirety, or any parts, of this mod
+2. You must cite the author(s) of this mod
+3. You must provide a link back to this page
