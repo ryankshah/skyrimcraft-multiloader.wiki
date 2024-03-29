@@ -12,6 +12,15 @@ If this is the case, please feel free to report an issue.
 
 <a href="https://www.curseforge.com/minecraft/mc-mods/the-ender-scrolls-skyrimcraft-the-revival"><img src="https://i.imgur.com/0QSqMFr.png" width=400/></a>
 
+### Dependencies
+
+As of the latest version of the mod, Skyrimcraft **1.20.4-0.1.0**, the mod has the following dependencies as outlined in its mod file:
+
+* [Curios](https://www.curseforge.com/minecraft/mc-mods/curios) - 7.3.1+1.20.4
+* [Geckolib](https://www.curseforge.com/minecraft/mc-mods/geckolib) - 4.4.2
+* [SmartBrainLib](https://www.curseforge.com/minecraft/mc-mods/smartbrainlib) - 1.13
+
+
 ![separator](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/separator.png)
 
 ## Skyrim's In-Game GUI
