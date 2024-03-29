@@ -59,6 +59,17 @@ As well as shouts, we have a spells and magicka system. In the latest version of
 ![magicinterface](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/screenshots/magic.png)
 
 
+## Skills
+
+This mod brings the skills of Skyrim into your Minecraft game, ranging from Archery to Pickpocketing. Access your Skills interface from the map menu.
+
+![magicinterface](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/screenshots/skills.png)
+
+Skills can be levelled through various mechanics, more information can be found on the [Skill page](https://github.com/ryankshah/skyrimcraft/wiki/Skills)
+
+![separator](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/separator.png)
+
+
 ## Alchemy
 
 A big part of Skyrim itself is Alchemy. In this mod, we are working on an Alchemy system which enables you to make potions of different kinds using the ingredients you gather on your journey! In the mod's current state, alchemy is a standalone system which just requires an alchemy table and the required ingredients. However, in future updates we plan on implementing a skills-based system to which Alchemy will become a part of.
