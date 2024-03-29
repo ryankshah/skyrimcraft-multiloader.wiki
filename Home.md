@@ -10,7 +10,7 @@ time to bring back this mod.
 NB: This mod is currently in a pre-release state and thus, you may encounter some bugs.
 If this is the case, please feel free to report an issue.
 
-<a href="https://www.curseforge.com/minecraft/mc-mods/the-ender-scrolls-skyrimcraft-the-revival"><img src="https://i.imgur.com/0QSqMFr.png" width=400/></a>
+<a href="https://www.curseforge.com/minecraft/mc-mods/the-ender-scrolls-skyrimcraft-the-revival"><img src="https://i.imgur.com/Avap1qq.png" width=400/></a>
 
 ### Dependencies
 
