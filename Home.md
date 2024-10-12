@@ -20,8 +20,8 @@ As of the latest version of the mod, Skyrimcraft **1.21-0.3.0**, the mod has the
 * [Common Network](https://modrinth.com/mod/common-network) - 1.0.16-1.21
 
 
-`Download on Modrinth here: https://modrinth.com/mod/the-ender-scrolls-skyrimcraft/`
-`Download on CurseForge here: https://www.curseforge.com/minecraft/mc-mods/the-ender-scrolls-skyrimcraft-the-revival`
+Download on **Modrinth** here: https://modrinth.com/mod/the-ender-scrolls-skyrimcraft/
+Download on **CurseForge** here: https://www.curseforge.com/minecraft/mc-mods/the-ender-scrolls-skyrimcraft-the-revival
 
 
 ![separator](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/separator.png)
