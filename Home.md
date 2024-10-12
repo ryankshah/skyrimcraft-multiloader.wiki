@@ -10,11 +10,6 @@ time to bring back this mod.
 NB: This mod is currently in a beta state and thus, you may encounter some bugs.
 If this is the case, please feel free to report an issue.
 
-<a href="https://modrinth.com/mod/the-ender-scrolls-skyrimcraft/">![image](https://github.com/user-attachments/assets/e3b2670e-bb19-400a-b92a-89d9874fb14a)</a>
-
-
-<a href="https://www.curseforge.com/minecraft/mc-mods/the-ender-scrolls-skyrimcraft-the-revival"><img src="https://i.imgur.com/LxhiFLI.png" width=400/></a>
-
 ### Dependencies
 
 As of the latest version of the mod, Skyrimcraft **1.21-0.3.0**, the mod has the following dependencies as outlined in its mod file:
@@ -23,6 +18,10 @@ As of the latest version of the mod, Skyrimcraft **1.21-0.3.0**, the mod has the
 * [Geckolib](https://modrinth.com/mod/geckolib) - 1.21-4.5.8
 * [Accessories](https://modrinth.com/mod/accessories) - 1.0.0-beta.35+1.21
 * [Common Network](https://modrinth.com/mod/common-network) - 1.0.16-1.21
+
+
+`Download on Modrinth here: https://modrinth.com/mod/the-ender-scrolls-skyrimcraft/`
+`Download on CurseForge here: https://www.curseforge.com/minecraft/mc-mods/the-ender-scrolls-skyrimcraft-the-revival`
 
 
 ![separator](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/separator.png)
