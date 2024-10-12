@@ -2,23 +2,27 @@
 
 # The Ender Scrolls - Skyrimcraft
 
-This is a [NeoForge](https://neoforged.net/) mod which aims to bring the
+This is a [NeoForge](https://neoforged.net/) and [Fabric](https://fabricmc.net/) mod which aims to bring the
 world of Skyrim right to your Minecraft world! With this mod previously left in a state
 for Minecraft 1.2.5 under my old handle madcrazydrumma, I felt that it was finally about
 time to bring back this mod.
 
-NB: This mod is currently in a pre-release state and thus, you may encounter some bugs.
+NB: This mod is currently in a beta state and thus, you may encounter some bugs.
 If this is the case, please feel free to report an issue.
+
+<a href="https://modrinth.com/mod/the-ender-scrolls-skyrimcraft/">![image](https://github.com/user-attachments/assets/e3b2670e-bb19-400a-b92a-89d9874fb14a)</a>
+
 
 <a href="https://www.curseforge.com/minecraft/mc-mods/the-ender-scrolls-skyrimcraft-the-revival"><img src="https://i.imgur.com/LxhiFLI.png" width=400/></a>
 
 ### Dependencies
 
-As of the latest version of the mod, Skyrimcraft **1.20.4-0.1.0**, the mod has the following dependencies as outlined in its mod file:
+As of the latest version of the mod, Skyrimcraft **1.21-0.3.0**, the mod has the following dependencies as outlined in its mod file:
 
-* [Curios](https://www.curseforge.com/minecraft/mc-mods/curios) - 7.3.1+1.20.4
-* [Geckolib](https://www.curseforge.com/minecraft/mc-mods/geckolib) - 4.4.2
-* [SmartBrainLib](https://www.curseforge.com/minecraft/mc-mods/smartbrainlib) - 1.13
+* [TerraBlender](https://modrinth.com/mod/terrablender) - 1.21-4.0.0.1
+* [Geckolib](https://modrinth.com/mod/geckolib) - 1.21-4.5.8
+* [Accessories](https://modrinth.com/mod/accessories) - 1.0.0-beta.35+1.21
+* [Common Network](https://modrinth.com/mod/common-network) - 1.0.16-1.21
 
 
 ![separator](https://raw.githubusercontent.com/ryankshah/skyrimcraft/dev-neo-1.20.4/src/main/resources/separator.png)
